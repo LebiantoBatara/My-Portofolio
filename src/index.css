@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-accent-blue: #1f4fff;
+  --color-accent-blue-soft: rgba(31, 79, 255, 0.13);
+  --color-accent-blue-dark: #6f8cff;
+}
+
+:root {
+  --bg-color: #f7f9ff;
+  --text-color: #111111;
+  --muted-color: #555555;
+  --accent-color: #1f4fff;
+  --accent-soft-color: rgba(31, 79, 255, 0.13);
+  --card-bg-color: #ffffff;
+  --shadow-color: rgba(17, 17, 17, 0.08);
+}
+
+.dark {
+  --bg-color: #0b0d15;
+  --text-color: #f3f4ff;
+  --muted-color: #c3c7e0;
+  --accent-color: #6f8cff;
+  --accent-soft-color: rgba(111, 140, 255, 0.18);
+  --card-bg-color: #141829;
+  --shadow-color: rgba(0, 0, 0, 0.65);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow-x: hidden;
+}
+
+/* Custom radial gradient backdrop */
+.radial-glow {
+  background-image: radial-gradient(circle at top, rgba(31, 79, 255, 0.12), transparent 65%);
+}
+.dark .radial-glow {
+  background-image: radial-gradient(circle at top, rgba(111, 140, 255, 0.08), transparent 65%);
+}
+
+/* Custom scroll bar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(155, 155, 155, 0.3);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(155, 155, 155, 0.5);
+}
